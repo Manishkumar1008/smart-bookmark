@@ -1,5 +1,7 @@
 # Smart Bookmark
 
+_Updated by humanize._
+
 Smart Bookmark is a web app for saving and managing your favorite links. Users sign in with Google, add bookmarks (title + URL), and see them update in real time across every open browser tab or device.
 
 ## Tech Stack
